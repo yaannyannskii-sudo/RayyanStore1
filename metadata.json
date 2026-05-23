@@ -1,0 +1,7 @@
+{
+  "name": "Rayyan Game Store - MLBB Marketplace",
+  "description": "Platform jual beli akun Mobile Legends terpercaya dengan sistem verifikasi keamanan, dikembangkan oleh Ahmad Rayyan Hafizh (XI TKJ 3).",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
